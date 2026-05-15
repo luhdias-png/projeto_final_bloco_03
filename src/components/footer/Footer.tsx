@@ -1,5 +1,6 @@
 import { FacebookLogoIcon, InstagramLogoIcon, YoutubeLogoIcon } from "@phosphor-icons/react";
 import logo from "../../assets/500px-Umbrella_Corporation_logo.svg.png";
+import { Link } from "react-router-dom";
 
 
 function Footer() {
@@ -50,21 +51,21 @@ function Footer() {
 
             <ul className="flex flex-col gap-3 text-zinc-400">
               <li>
-                <a
-                  href="#"
+                <Link
+                to='/'
                   className="hover:text-red-600 transition"
                 >
                   Início
-                </a>
+                </Link>
               </li>
 
               <li>
-                <a
-                  href="#"
+                <Link
+                to='categorias'
                   className="hover:text-red-600 transition"
                 >
                   Categorias
-                </a>
+                </Link>
               </li>
 
               <li>

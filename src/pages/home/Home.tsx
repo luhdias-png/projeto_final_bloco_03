@@ -1,4 +1,5 @@
 import logo from "../../assets/500px-Umbrella_Corporation_logo.svg.png";
+import { Link } from "react-router-dom";
 
 
 function Home() {
@@ -30,7 +31,8 @@ function Home() {
 
               <div className="flex flex-wrap gap-4">
 
-                <button
+                <Link
+                to='/categorias'
                   className="
                     bg-red-700
                     hover:bg-black transition duration-1000 cursor-pointer
@@ -47,23 +49,28 @@ function Home() {
                   "
                 >
                   Conheça nossos projetos
-                </button>
+                </Link>
 
-                <button
-                  className="
-                    border
-                    border-zinc-700
-                    hover:border-red-700
-                    hover:bg-red-600/80 transition duration-500
-                    px-8
-                    py-4
-                    rounded-2xl
-                    font-semibold
-                    transition
-                  "
-                >
-                  Saiba mais
-                </button>
+<a
+  href="https://residentevil.fandom.com/wiki/Umbrella_Corporation"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="
+    border
+    border-zinc-700
+    hover:border-red-700
+    hover:bg-red-600/80
+    transition
+    duration-500
+    px-8
+    py-4
+    rounded-2xl
+    font-semibold
+    inline-block
+  "
+>
+  Saiba mais
+</a>
               </div>
             </div>
 
@@ -88,6 +95,7 @@ function Home() {
                     z-10
                     drop-shadow-[0_0_30px_rgba(255,0,0,0.4)]
                     animate-spin [animation-duration:100s]
+                    hover:[animation-play-state:paused]
                   "
                 />
               </div>
@@ -123,6 +131,7 @@ function Home() {
             >
             </div>
 
+                <h1 className="text-white"> oie</h1>
             </div>
         </div>
       </section>

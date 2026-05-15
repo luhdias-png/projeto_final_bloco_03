@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import logo from "../../assets/500px-Umbrella_Corporation_logo.svg.png";
 
 function Navbar() {
@@ -21,10 +22,11 @@ function Navbar() {
             />
 
             <div>
-              <h1 className="text-2xl font-extrabold text-red-700 tracking-wide hover:text-white transition duration-500">
+                <Link to='/' className="text-2xl font-extrabold text-red-700 tracking-wide hover:text-white transition duration-500">
+              <h1>
                 Umbrella Corp
               </h1>
-
+                </Link>
               <p className="text-sm text-zinc-400">
                 Nosso negocio é a vida.
               </p>
@@ -33,8 +35,8 @@ function Navbar() {
 
           {/* Navegação */}
           <nav className="flex items-center gap-9">
-            <a
-              href="#"
+            <Link
+              to='/'
               className="
                 text-zinc-300
                 hover:text-red-600
@@ -43,10 +45,10 @@ function Navbar() {
               "
             >
               Início
-            </a>
+            </Link>
 
-            <a
-              href="#"
+            <Link
+              to='/categorias'
               className="
                 text-zinc-300
                 hover:text-red-600
@@ -55,7 +57,7 @@ function Navbar() {
               "
             >
               Categorias
-            </a>
+            </Link>
 
             <a
               href="#"
