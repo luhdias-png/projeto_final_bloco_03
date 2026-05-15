@@ -1,0 +1,79 @@
+import logo from "../../assets/500px-Umbrella_Corporation_logo.svg.png";
+
+function Navbar() {
+  return (
+    <header className="w-full bg-zinc-950 shadow-lg border-b border-red-900">
+      <div className="max-w-7xl mx-auto px-6">
+        
+        <div className="flex items-center justify-between h-20">
+
+          <div className="flex items-center gap-4">
+
+            <img
+              src={logo}
+              alt="Umbrella Corporation Logo"
+              className="
+                w-14 
+                h-14 
+                object-contain
+                drop-shadow-[0_0_8px_rgba(255,0,0,0.6)]
+              "
+            />
+
+            <div>
+              <h1 className="text-2xl font-extrabold text-red-700 tracking-wide hover:text-white transition duration-500">
+                Umbrella Corp
+              </h1>
+
+              <p className="text-sm text-zinc-400">
+                Nosso negocio é a vida.
+              </p>
+            </div>
+          </div>
+
+          {/* Navegação */}
+          <nav className="flex items-center gap-9">
+            <a
+              href="#"
+              className="
+                text-zinc-300
+                hover:text-red-600
+                transition
+                font-medium
+              "
+            >
+              Início
+            </a>
+
+            <a
+              href="#"
+              className="
+                text-zinc-300
+                hover:text-red-600
+                transition
+                font-medium
+              "
+            >
+              Categorias
+            </a>
+
+            <a
+              href="#"
+              className="
+                text-zinc-300
+                hover:text-red-600
+                transition
+                font-medium
+              "
+            >
+              Pesquisas
+            </a>
+          </nav>
+
+        </div>
+      </div>
+    </header>
+  );
+}
+
+export default Navbar;
