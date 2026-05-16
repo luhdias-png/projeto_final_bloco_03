@@ -59,6 +59,18 @@ function Navbar() {
               Categorias
             </Link>
 
+            <Link
+              to='/cadastrarCategoria'
+              className="
+                text-zinc-300
+                hover:text-red-600
+                transition
+                font-medium
+              "
+            >
+              Cadastrar
+            </Link>
+
             <a
               href="#"
               className="

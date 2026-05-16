@@ -1,7 +1,22 @@
+import { useEffect, useState } from "react";
+import CardCategoria from "../../components/categorias/cardcategorias/CardCategorias";
+import type Categoria from "../../../src/assets/models/Categoria";
+import { buscar } from "../../services/Service";
 
 function Categorias() {
-  
-    
+  const [categorias, setCategorias] = useState<Categoria[]>([]);
+
+  async function buscarCategorias() {
+    try {
+      await buscar('/categoria', setCategorias, {});
+    } catch (error) {
+      console.error("Erro ao buscar categorias:", error);
+    }
+  }
+
+  useEffect(() => {
+    buscarCategorias();
+  }, []);
 
   return (
     <main className="min-h-screen bg-zinc-950 text-white">
@@ -30,10 +45,10 @@ function Categorias() {
 
       {/* Categorias */}
       <section className="max-w-7xl mx-auto px-6 py-20">
-
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
-
-          
+          {categorias.map((categoria) => (
+            <CardCategoria key={categoria.id} categoria={categoria} />
+          ))}
         </div>
       </section>
     </main>
